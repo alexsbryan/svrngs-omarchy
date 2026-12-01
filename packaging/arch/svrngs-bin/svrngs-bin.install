@@ -1,4 +1,4 @@
-# Copied by ../bump from svrngs packaging/arch/svrngs-bin.install@5c419bc42f01d1225f9943620ae4734b120c142a.
+# Copied by ../bump from svrngs packaging/arch/svrngs-bin.install@c1a402b78997c1fa9a7f361a37b5bb26c70936ed.
 post_install() {
   echo "svrngs: to keep it running whenever you log in, run as yourself:"
   echo "  systemctl --user enable --now svrngs"
