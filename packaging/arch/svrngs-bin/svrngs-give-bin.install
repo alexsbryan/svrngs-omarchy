@@ -1,4 +1,4 @@
-# Copied by ../bump from svrngs packaging/arch/svrngs-give-bin.install@5032e3b7ee9ccf7f7bd2018babe6b95c2996bca4.
+# Copied by ../bump from svrngs packaging/arch/svrngs-give-bin.install@bf17aed7681f925ec413269127a580c6614ed9d8.
 post_install() {
   echo "give: to keep apps for your groups whenever you log in, run as yourself:"
   echo "  systemctl --user enable --now give"

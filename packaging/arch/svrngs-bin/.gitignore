@@ -1,4 +1,4 @@
-# Copied by ../bump from svrngs packaging/arch/.gitignore@5032e3b7ee9ccf7f7bd2018babe6b95c2996bca4.
+# Copied by ../bump from svrngs packaging/arch/.gitignore@bf17aed7681f925ec413269127a580c6614ed9d8.
 # What makepkg leaves here.
 /src/
 /pkg/
