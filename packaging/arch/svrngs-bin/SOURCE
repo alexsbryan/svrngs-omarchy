@@ -1,10 +1,10 @@
 # Where each file here came from. ../bump writes this folder: change
 # svrngs's packaging/arch or ../omarchy/, then run it again.
-.gitignore	svrngs packaging/arch/.gitignore@c60fb56a40ac749e5f5b5abc4c19e3a2ea8114a6
-PKGBUILD	svrngs packaging/arch/PKGBUILD@c60fb56a40ac749e5f5b5abc4c19e3a2ea8114a6, with omarchy/updated-by's sum
-keys/pgp/46B4D67C5E6621093BB1AB2B057BF9082AA03CFB.asc	svrngs svrngs-release-key.asc@c60fb56a40ac749e5f5b5abc4c19e3a2ea8114a6
-svrngs-bin.install	svrngs packaging/arch/svrngs-bin.install@c60fb56a40ac749e5f5b5abc4c19e3a2ea8114a6
-svrngs.desktop	svrngs packaging/arch/svrngs.desktop@c60fb56a40ac749e5f5b5abc4c19e3a2ea8114a6
-svrngs.service	svrngs packaging/arch/svrngs.service@c60fb56a40ac749e5f5b5abc4c19e3a2ea8114a6
-svrngs.svg	svrngs packaging/arch/svrngs.svg@c60fb56a40ac749e5f5b5abc4c19e3a2ea8114a6
+.gitignore	svrngs packaging/arch/.gitignore@20f936c56ae22747801cbf5dbc3f5bd28616309a
+PKGBUILD	svrngs packaging/arch/PKGBUILD@20f936c56ae22747801cbf5dbc3f5bd28616309a, with omarchy/updated-by's sum
+keys/pgp/46B4D67C5E6621093BB1AB2B057BF9082AA03CFB.asc	svrngs svrngs-release-key.asc@20f936c56ae22747801cbf5dbc3f5bd28616309a
+svrngs-bin.install	svrngs packaging/arch/svrngs-bin.install@20f936c56ae22747801cbf5dbc3f5bd28616309a
+svrngs.desktop	svrngs packaging/arch/svrngs.desktop@20f936c56ae22747801cbf5dbc3f5bd28616309a
+svrngs.service	svrngs packaging/arch/svrngs.service@20f936c56ae22747801cbf5dbc3f5bd28616309a
+svrngs.svg	svrngs packaging/arch/svrngs.svg@20f936c56ae22747801cbf5dbc3f5bd28616309a
 updated-by	svrngs-fam packaging/arch/omarchy/updated-by, in place of svrngs's
